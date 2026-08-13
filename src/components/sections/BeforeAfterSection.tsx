@@ -103,7 +103,7 @@ export const BeforeAfterSection: React.FC<BeforeAfterSectionProps> = ({
             ref={containerRef}
             onMouseDown={handleMouseDown}
             onTouchStart={handleTouchStart}
-            className="relative h-[350px] sm:h-[480px] w-full rounded-3xl overflow-hidden shadow-2xl border-4 border-white select-none cursor-ew-resize touch-none"
+            className="relative h-[260px] sm:h-[420px] lg:h-[500px] w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white select-none cursor-ew-resize touch-none"
           >
             {/* AFTER IMAGE (REAL PHOTO 2 - DEPOIS) */}
             <div className="absolute inset-0 w-full h-full">
@@ -114,7 +114,7 @@ export const BeforeAfterSection: React.FC<BeforeAfterSectionProps> = ({
                 priority
                 className="object-cover"
               />
-              <div className="absolute bottom-6 right-6 px-4 py-2 bg-brand-dark/85 backdrop-blur-md text-white rounded-full text-xs font-bold uppercase tracking-widest border border-white/20 shadow-md">
+              <div className="absolute bottom-3 right-3 sm:bottom-6 sm:right-6 px-3 py-1.5 sm:px-4 sm:py-2 bg-brand-dark/85 backdrop-blur-md text-white rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-widest border border-white/20 shadow-md pointer-events-none">
                 Depois ✨
               </div>
             </div>
@@ -131,7 +131,7 @@ export const BeforeAfterSection: React.FC<BeforeAfterSectionProps> = ({
                 priority
                 className="object-cover"
               />
-              <div className="absolute bottom-6 left-6 px-4 py-2 bg-slate-900/85 backdrop-blur-md text-white rounded-full text-xs font-bold uppercase tracking-widest border border-white/20 shadow-md">
+              <div className="absolute bottom-3 left-3 sm:bottom-6 sm:left-6 px-3 py-1.5 sm:px-4 sm:py-2 bg-slate-900/85 backdrop-blur-md text-white rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-widest border border-white/20 shadow-md pointer-events-none">
                 Antes ⚡
               </div>
             </div>
@@ -141,8 +141,8 @@ export const BeforeAfterSection: React.FC<BeforeAfterSectionProps> = ({
               className="absolute top-0 bottom-0 w-1 bg-white shadow-[0_0_15px_rgba(255,255,255,0.9)] z-20"
               style={{ left: `${sliderPosition}%` }}
             >
-              <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white text-brand-primary shadow-2xl border-2 border-brand-primary flex items-center justify-center hover:scale-110 active:scale-95 transition-transform cursor-grab active:cursor-grabbing">
-                <MoveHorizontal className="w-6 h-6 text-brand-primary" />
+              <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white text-brand-primary shadow-2xl border-2 border-brand-primary flex items-center justify-center hover:scale-110 active:scale-95 transition-transform cursor-grab active:cursor-grabbing">
+                <MoveHorizontal className="w-5 h-5 sm:w-6 sm:h-6 text-brand-primary" />
               </div>
             </div>
 

@@ -98,9 +98,9 @@ export const ContactSection: React.FC = () => {
                 <div className="p-3 bg-cyan-50 text-brand-cyan rounded-xl shrink-0">
                   <Mail className="w-6 h-6" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <h3 className="font-bold text-slate-900 text-sm">E-mail Oficial</h3>
-                  <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                  <p className="text-xs text-slate-600 mt-1 leading-relaxed break-words">
                     contato@odontovitta.com.br<br />
                     atendimento@odontovitta.com.br
                   </p>

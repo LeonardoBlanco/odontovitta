@@ -39,22 +39,22 @@ export const ClinicStatsSection: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 lg:gap-12">
           {stats.map((stat, idx) => (
             <div
               key={idx}
-              className={`p-6 rounded-3xl glass-dark border border-white/10 text-center space-y-2 transition-all duration-700 transform ${
+              className={`p-4 sm:p-6 rounded-2xl sm:rounded-3xl glass-dark border border-white/10 text-center space-y-1.5 sm:space-y-2 transition-all duration-700 transform ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
               style={{ transitionDelay: `${idx * 150}ms` }}
             >
-              <div className="text-4xl sm:text-5xl font-extrabold font-heading text-gradient-cyan tracking-tight">
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-gradient-cyan tracking-tight">
                 {stat.value}
               </div>
-              <div className="text-base font-bold text-white font-heading">
+              <div className="text-xs sm:text-base font-bold text-white font-heading">
                 {stat.label}
               </div>
-              <p className="text-xs text-slate-400">
+              <p className="text-[10px] sm:text-xs text-slate-400">
                 {stat.sub}
               </p>
             </div>

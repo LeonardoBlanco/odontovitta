@@ -104,38 +104,38 @@ export const HeroSection: React.FC = () => {
             </div>
 
             {/* FLOATING BADGE 1 - RATING */}
-            <div className="absolute -top-4 -left-4 sm:top-6 sm:-left-8 glass-card p-3.5 sm:p-4 rounded-2xl shadow-lg flex items-center gap-3 animate-float">
-              <div className="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-500 flex items-center justify-center shrink-0">
-                <Star className="w-6 h-6 fill-amber-400 text-amber-400" />
+            <div className="absolute top-2 left-2 sm:top-6 sm:-left-8 glass-card p-2.5 sm:p-4 rounded-2xl shadow-lg flex items-center gap-2.5 sm:gap-3 animate-float max-sm:scale-90 max-sm:origin-top-left">
+              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-amber-400/20 text-amber-500 flex items-center justify-center shrink-0">
+                <Star className="w-4 h-4 sm:w-6 sm:h-6 fill-amber-400 text-amber-400" />
               </div>
               <div>
-                <div className="flex items-center gap-1 font-bold text-slate-900 text-sm sm:text-base">
+                <div className="flex items-center gap-1 font-bold text-slate-900 text-xs sm:text-base">
                   <span>4.9/5</span>
-                  <div className="flex text-amber-400 text-xs">★★★★★</div>
+                  <div className="flex text-amber-400 text-[10px] sm:text-xs">★★★★★</div>
                 </div>
-                <p className="text-[11px] text-slate-600 font-medium">Avaliação dos pacientes</p>
+                <p className="text-[10px] sm:text-[11px] text-slate-600 font-medium whitespace-nowrap">Avaliação dos pacientes</p>
               </div>
             </div>
 
             {/* FLOATING BADGE 2 - EXPERIENCE */}
-            <div className="absolute top-1/2 -right-4 sm:-right-8 -translate-y-1/2 glass-card p-3.5 sm:p-4 rounded-2xl shadow-lg flex items-center gap-3 animate-floatSlow">
-              <div className="w-10 h-10 rounded-xl bg-sky-500/20 text-brand-primary flex items-center justify-center shrink-0">
-                <Award className="w-6 h-6 text-brand-primary" />
+            <div className="absolute top-1/2 right-2 sm:-right-8 -translate-y-1/2 glass-card p-2.5 sm:p-4 rounded-2xl shadow-lg flex items-center gap-2.5 sm:gap-3 animate-floatSlow max-sm:scale-90 max-sm:origin-right">
+              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-sky-500/20 text-brand-primary flex items-center justify-center shrink-0">
+                <Award className="w-4 h-4 sm:w-6 sm:h-6 text-brand-primary" />
               </div>
               <div>
-                <span className="block font-bold text-slate-900 text-sm sm:text-base">10+ Anos</span>
-                <p className="text-[11px] text-slate-600 font-medium">De experiência clínica</p>
+                <span className="block font-bold text-slate-900 text-xs sm:text-base">10+ Anos</span>
+                <p className="text-[10px] sm:text-[11px] text-slate-600 font-medium whitespace-nowrap">De experiência clínica</p>
               </div>
             </div>
 
             {/* FLOATING BADGE 3 - SMILES */}
-            <div className="absolute -bottom-6 left-6 sm:left-12 glass-card p-3.5 sm:p-4 rounded-2xl shadow-lg flex items-center gap-3 animate-float" style={{ animationDelay: '1.5s' }}>
-              <div className="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-600 flex items-center justify-center shrink-0">
-                <Sparkles className="w-6 h-6 text-emerald-600" />
+            <div className="absolute -bottom-4 left-4 sm:-bottom-6 sm:left-12 glass-card p-2.5 sm:p-4 rounded-2xl shadow-lg flex items-center gap-2.5 sm:gap-3 animate-float max-sm:scale-90 max-sm:origin-bottom-left" style={{ animationDelay: '1.5s' }}>
+              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-emerald-500/20 text-emerald-600 flex items-center justify-center shrink-0">
+                <Sparkles className="w-4 h-4 sm:w-6 sm:h-6 text-emerald-600" />
               </div>
               <div>
-                <span className="block font-bold text-slate-900 text-sm sm:text-base">+5.000</span>
-                <p className="text-[11px] text-slate-600 font-medium">Sorrisos transformados</p>
+                <span className="block font-bold text-slate-900 text-xs sm:text-base">+5.000</span>
+                <p className="text-[10px] sm:text-[11px] text-slate-600 font-medium whitespace-nowrap">Sorrisos transformados</p>
               </div>
             </div>
 

@@ -58,12 +58,12 @@ export const Header: React.FC = () => {
           </a>
 
           {/* DESKTOP NAV */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-5 xl:gap-8">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium text-slate-700 hover:text-brand-primary transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-primary hover:after:w-full after:transition-all"
+                className="text-xs xl:text-sm font-medium text-slate-700 hover:text-brand-primary transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-primary hover:after:w-full after:transition-all whitespace-nowrap"
               >
                 {link.name}
               </a>
@@ -71,7 +71,7 @@ export const Header: React.FC = () => {
           </nav>
 
           {/* CTA BUTTON */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden md:flex items-center gap-3 shrink-0">
             <a
               href="tel:11999999999"
               className="p-2.5 text-slate-600 hover:text-brand-primary hover:bg-sky-50 rounded-xl transition-colors"
@@ -83,20 +83,20 @@ export const Header: React.FC = () => {
               href={whatsappUrl}
               target="_blank"
               rel="noreferrer"
-              className="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-medium text-sm rounded-xl shadow-md hover:shadow-emerald-500/25 hover:scale-105 active:scale-95 transition-all flex items-center gap-2"
+              className="px-4 xl:px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-medium text-xs xl:text-sm rounded-xl shadow-md hover:shadow-emerald-500/25 hover:scale-105 active:scale-95 transition-all flex items-center gap-2 whitespace-nowrap"
             >
               <MessageCircle className="w-4 h-4 fill-white" />
               <span>Agendar no WhatsApp</span>
             </a>
           </div>
 
-          {/* MOBILE TOGGLE */}
-          <div className="flex sm:hidden items-center gap-2">
+          {/* MOBILE & TABLET TOGGLE */}
+          <div className="flex lg:hidden items-center gap-2">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noreferrer"
-              className="px-3 py-2 bg-emerald-500 text-white rounded-lg text-xs font-semibold flex items-center gap-1"
+              className="px-3 py-2 bg-emerald-500 text-white rounded-lg text-xs font-semibold flex items-center gap-1 sm:hidden"
             >
               <MessageCircle className="w-3.5 h-3.5 fill-white" />
               <span>Agendar</span>
