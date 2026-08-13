@@ -106,14 +106,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={`${jakarta.variable} ${outfit.variable} scroll-smooth`}>
+    <html lang="pt-BR" suppressHydrationWarning className={`${jakarta.variable} ${outfit.variable} scroll-smooth`}>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdSchema) }}
         />
       </head>
-      <body className="font-sans antialiased bg-white text-slate-800">
+      <body suppressHydrationWarning className="font-sans antialiased bg-white text-slate-800">
         {children}
       </body>
     </html>
